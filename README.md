@@ -76,6 +76,17 @@ genlayer deploy signal_verifier.py --network bradbury
 The first line of the contract pins the GenLayer SDK version via the
 `# { "Depends": "py-genlayer:..." }` header.
 
+## Live deployment
+
+This contract is deployed and live on **GenLayer Studio**.
+
+- **Network:** GenLayer Studio (`https://studio.genlayer.com/api`)
+- **Contract address:** `0x926A3b2C039a02290A7503ae94641c15C53D57c7`
+- **Deployed version:** `2.0.0` (verified live via `get_version()`)
+
+> Verified by a read-only `get_version()` call against the deployed contract;
+> the on-chain version matches the `VERSION` constant in the source file.
+
 ## License
 
 [MIT](./LICENSE)
